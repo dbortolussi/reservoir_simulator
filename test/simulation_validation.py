@@ -1,8 +1,7 @@
 import os
 import sys
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "python"))
+sys.path.append(os.path.join(os.path.dirname(__file__), "..", "build"))
 import numpy as np
-from permeability_fields import log_correlated_gaussian
 import pyressim
 import matplotlib.pyplot as plt
 from scipy.interpolate import interp1d

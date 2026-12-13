@@ -2,8 +2,7 @@ import os
 import sys
 import numpy as np
 
-lib_path = r"C:\Users\Daniel\Documents\C++\reservoir_project\out\build\x64-release"
-sys.path.insert(0, lib_path)
+sys.path.append(os.path.join(os.path.dirname(__file__), "..", "build"))
 
 import pyressim
 
